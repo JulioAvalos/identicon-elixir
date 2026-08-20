@@ -15,6 +15,8 @@ Pipeline (`Identicon.main/1`):
 5. Map surviving cells to 50x50px rectangles on 250x250 canvas
 6. Render with `:egd`, save as `<input>.png`
 
+Output PNG is saved in project root, named after your input string (e.g. `Identicon.main("asdf")` -> `asdf.png`).
+
 ## What it has
 
 - `lib/identicon.ex` — pipeline logic (`main/1`, hash/color/grid/pixel_map/draw/save steps)
